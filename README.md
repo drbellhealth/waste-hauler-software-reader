@@ -1,1 +1,0 @@
-# waste-hauler-software-reader

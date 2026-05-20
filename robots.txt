@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tackroute-v7.example/sitemap.xml
